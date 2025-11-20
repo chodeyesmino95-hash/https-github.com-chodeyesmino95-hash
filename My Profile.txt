@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; max-width: 800px; }
+    .profile { text-align: center; }
+    .profile img { border-radius: 50%; width: 150px; height: 150px; object-fit: cover; }
+    .profile h1 { margin: 20px 0 5px; }
+    .profile p { color: #555; line-height: 1.5; }
+    .social-links a { margin: 0 10px; text-decoration: none; color: #1a0dab; }
+    .social-links a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="profile">
+    <img src="https://via.placeholder.com/150" alt="Profile photo" />
+    <h1>Your Name</h1>
+    <p>Short bio: Who you are, what you do, what you're passionate about.</p>
+    <div class="social-links">
+      <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a>
+      <a href="https://twitter.com/yourusername" target="_blank">Twitter</a>
+    </div>
+  </div>
+</body>
+</html>
